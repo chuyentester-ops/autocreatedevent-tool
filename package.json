@@ -1,0 +1,17 @@
+{
+  "name": "site-navigation-tester",
+  "version": "1.0.0",
+  "description": "Automated site navigation and form submission for event tracking testing",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test-site-navigation.js"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "dependencies": {
+    "express": "^4.22.1",
+    "puppeteer": "^21.0.0"
+  }
+}
